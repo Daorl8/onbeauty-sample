@@ -55,7 +55,7 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
 :root{
   --cocoa:#2A201B; --cocoa2:#221A16; --line-d:#4A3D35;
   --cream:#F3ECE2; --paper:#FAF6F0; --sand:#D9C6AE;
-  --ink:#2A201B; --body:#4A3F38; --soft:#6A5D54; --line:#E2D7C9; --taupe:#7E6450;
+  --ink:#2A201B; --body:#4A3F38; --line:#E2D7C9; --taupe:#7E6450;
   --ko:"OB Ko",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
   --serif:"OB Serif","OB Ko",-apple-system,"Malgun Gothic",sans-serif;
   --sans:"OB Sans","OB Ko",-apple-system,"Malgun Gothic",sans-serif;
@@ -128,7 +128,7 @@ h2.h{ margin-top:16px; font-family:var(--ko); font-weight:500; font-size:clamp(1
 /* 원칙 */
 .principle{ position:relative; overflow:hidden; padding:clamp(88px,11vw,140px) 0; }
 .principle .wrap{ position:relative; }
-.principle .lily2{ position:absolute; right:-8%; top:50%; transform:translateY(-50%) scaleX(-1); width:min(46%,380px); height:auto; opacity:.12; pointer-events:none; } /* 중후반 장식(화면 검토 #8) */
+.principle .lily2{ position:absolute; right:max(-2%, calc((100vw - var(--max)) / 2 - 120px)); top:50%; transform:translateY(-50%) scaleX(-1); width:min(46%,380px); height:auto; opacity:.12; pointer-events:none; } /* 중후반 장식(화면 검토 #8) */
 .plist{ display:grid; grid-template-columns:minmax(0,1fr); gap:0; margin-top:clamp(36px,4vw,56px); border-top:1px solid var(--line-d); }
 .plist li{ padding:30px 0; border-bottom:1px solid var(--line-d); }
 .plist h3{ display:flex; gap:16px; align-items:baseline; font-size:clamp(1.15rem,2vw,1.45rem); font-weight:500; color:var(--cream); }
@@ -169,10 +169,6 @@ h2.h{ margin-top:16px; font-family:var(--ko); font-weight:500; font-size:clamp(1
 .visit .btns{ display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
 .mapframe{ width:100%; height:340px; border:0; border-radius:var(--r); background:var(--cocoa2); }
 
-/* 마무리 */
-.closing{ padding:clamp(88px,11vw,150px) 0; background:var(--cream); text-align:center; }
-.closing p.big{ font-size:clamp(1.35rem,2.8vw,2rem); font-weight:500; line-height:1.5; color:var(--ink); }
-.closing .btns{ display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin-top:32px; }
 
 /* 푸터 */
 .site-foot{ padding:56px 0 64px; background:var(--cocoa2); color:#C9BCAE; font-size:.88rem; --focus:var(--cream); }
@@ -247,7 +243,7 @@ h2.h{ margin-top:16px; font-family:var(--ko); font-weight:500; font-size:clamp(1
 <a class="skip" href="#main">본문 바로가기</a>
 <header class="site-head">
   <div class="bar">
-    <a class="logo" href="#top"><img src="ob-logo-c.png" alt="ONBEAUTY AESTHETIC 온뷰티" width="520" height="264" /></a>
+    <a class="logo" href="#top"><img src="ob-logo-c.png" alt="ONBEAUTY AESTHETIC 온뷰티" width="260" height="132" /></a>
     <nav class="nav" aria-label="섹션">
       <a href="#about">소개</a>
       <a href="#focus">전문 분야</a>
@@ -328,7 +324,7 @@ h2.h{ margin-top:16px; font-family:var(--ko); font-weight:500; font-size:clamp(1
         <h2 class="h" id="principle-h">모든 피부에 똑같은 <span class="nw">관리는 <span lang="en">NO</span></span></h2>
       </div>
       <ul class="plist">
-        <li class="reveal"><h3><span lang="en">i.</span>고객의 신뢰를 최우선으로 생각합니다</h3><p>고객 한 분 한 분의 피부 문제 해결을 위해 지속적으로 관심을 기울이며, 각 피부 상태에 맞는 홈케어 방법을 제안하고 체크업합니다.</p></li>
+        <li class="reveal"><h3>고객의 신뢰를 최우선으로 생각합니다</h3><p>고객 한 분 한 분의 피부 문제 해결을 위해 지속적으로 관심을 기울이며, 각 피부 상태에 맞는 홈케어 방법을 제안하고 체크업합니다.</p></li>
       </ul>
     </div>
   </section>
@@ -410,7 +406,7 @@ h2.h{ margin-top:16px; font-family:var(--ko); font-weight:500; font-size:clamp(1
 
 <footer class="site-foot">
   <div class="wrap">
-    <a class="logo" href="#top"><img src="ob-logo-c.png" alt="ONBEAUTY AESTHETIC 온뷰티" width="520" height="264" loading="lazy" decoding="async" /></a>
+    <a class="logo" href="#top"><img src="ob-logo-c.png" alt="ONBEAUTY AESTHETIC 온뷰티" width="260" height="132" loading="lazy" decoding="async" /></a>
     <div class="row">
       <p>온뷰티 · 부산 해운대구 <span class="nw">센텀1로 9</span> 롯데갤러리움 <span class="nw">s동 319호</span></p>
       <p><a class="nw" href="tel:050714233225">0507-1423-3225</a> · <a class="nw" href="https://www.instagram.com/onbeauty_est/" target="_blank" rel="noopener" lang="en">@onbeauty_est</a></p>
